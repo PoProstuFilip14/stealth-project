@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cjihcsy1vudva"]
+
+[ext_resource type="Script" uid="uid://c8jdiqha24smf" path="res://scripts/condition_bar.gd" id="1_3ek80"]
+[ext_resource type="Texture2D" uid="uid://bmts20inbfqpc" path="res://assets/sprites/player/UnderBar.png" id="1_j1liu"]
+[ext_resource type="Texture2D" uid="uid://bdk4qcbcrh3l1" path="res://assets/sprites/player/ProgressBar.png" id="2_vk1xl"]
+
+[node name="conditionBar" type="TextureProgressBar" unique_id=1467388304]
+texture_filter = 1
+texture_under = ExtResource("1_j1liu")
+texture_progress = ExtResource("2_vk1xl")
+script = ExtResource("1_3ek80")
+
+[node name="Timer" type="Timer" parent="." unique_id=1037959654]
+wait_time = 0.5
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

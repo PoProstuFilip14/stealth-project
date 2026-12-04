@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://tx61idf44qy4"]
+
+[ext_resource type="Texture2D" uid="uid://jpsohtjjnbi1" path="res://assets/sprites/level_editor/Treasure.png" id="1_dubxd"]
+[ext_resource type="Script" uid="uid://caxc3k7h6ud5s" path="res://scripts/treasure.gd" id="1_it12x"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dubxd"]
+radius = 9.0
+
+[node name="Treasure" type="Node2D" unique_id=650125862]
+script = ExtResource("1_it12x")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1786795893]
+texture_filter = 1
+texture = ExtResource("1_dubxd")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=775566467]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1993355643]
+shape = SubResource("CircleShape2D_dubxd")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

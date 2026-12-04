@@ -1,0 +1,315 @@
+[gd_scene format=3 uid="uid://cwpi47lte5ie1"]
+
+[ext_resource type="Script" uid="uid://cbmaope8pmniu" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://xtxllngv3ifr" path="res://assets/sprites/player/PlayerIdle-1.png.png" id="2_4r5pv"]
+[ext_resource type="Texture2D" uid="uid://dpamrtdvilaod" path="res://assets/sprites/player/PlayerRight-1.png.png" id="2_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://c4u34dxl05tda" path="res://assets/sprites/player/PlayerLeft-1.png.png" id="2_ur7pv"]
+[ext_resource type="Texture2D" uid="uid://bg2ipvruthpxe" path="res://assets/sprites/player/InteractionButton-1.png.png" id="2_wnwbv"]
+[ext_resource type="Texture2D" uid="uid://pleve7otaatq" path="res://assets/sprites/player/PlayerIdle-2.png.png" id="3_60mlk"]
+[ext_resource type="Texture2D" uid="uid://rl0va0cllg8x" path="res://assets/sprites/player/InteractionButton-2.png.png" id="3_gl8cc"]
+[ext_resource type="Texture2D" uid="uid://cvwp7o1gvcy6f" path="res://assets/sprites/player/PlayerRight-2.png.png" id="3_tuyoq"]
+[ext_resource type="Texture2D" uid="uid://bessk64knvsxj" path="res://assets/sprites/player/PlayerLeft-2.png.png" id="3_y4r1p"]
+[ext_resource type="Texture2D" uid="uid://b5dkqll2287d0" path="res://assets/sprites/player/InteractionButton-3.png.png" id="4_487ah"]
+[ext_resource type="Texture2D" uid="uid://cke15obljp14" path="res://assets/sprites/player/PlayerLeft-3.png.png" id="4_d2wvv"]
+[ext_resource type="Texture2D" uid="uid://c3nhs1gfkywtk" path="res://assets/sprites/player/PlayerRight-3.png.png" id="4_fjrip"]
+[ext_resource type="Texture2D" uid="uid://ch1301y60edhe" path="res://assets/sprites/player/PlayerBack-1.png.png" id="4_i4ail"]
+[ext_resource type="Texture2D" uid="uid://b5rf8kcl55dbm" path="res://assets/sprites/player/PlayerIdleBack-1.png.png" id="4_ujl30"]
+[ext_resource type="Texture2D" uid="uid://d2fco6ofufnet" path="res://assets/sprites/player/PlayerLeft-4.png.png" id="5_3v2ag"]
+[ext_resource type="Texture2D" uid="uid://ce1iigfqvrvhk" path="res://assets/sprites/player/PlayerIdleBack-2.png.png" id="5_31cv2"]
+[ext_resource type="Texture2D" uid="uid://b83jks4l8f5tf" path="res://assets/sprites/player/PlayerBack-2.png.png" id="5_a38lo"]
+[ext_resource type="Texture2D" uid="uid://chpkhmdgsumgh" path="res://assets/sprites/player/InteractionButton-4.png.png" id="5_md1ol"]
+[ext_resource type="Texture2D" uid="uid://d3k8pbljpnk2h" path="res://assets/sprites/player/PlayerRight-4.png.png" id="5_smehm"]
+[ext_resource type="Texture2D" uid="uid://bnsyj4aystn6l" path="res://assets/sprites/player/PlayerBack-3.png.png" id="6_4ni07"]
+[ext_resource type="Texture2D" uid="uid://mjyqp50ifall" path="res://assets/sprites/player/InteractionButton-5.png.png" id="6_bj30b"]
+[ext_resource type="Texture2D" uid="uid://dquga437u0ua3" path="res://assets/sprites/player/PlayerIdleLeft-1.png.png" id="6_pf23h"]
+[ext_resource type="Texture2D" uid="uid://crvjjcq2m3u7p" path="res://assets/sprites/player/PlayerIdleLeft-2.png.png" id="7_dt7fs"]
+[ext_resource type="Texture2D" uid="uid://b2bdikdg10o3t" path="res://assets/sprites/player/PlayerBack-4.png.png" id="7_l71n6"]
+[ext_resource type="Texture2D" uid="uid://r7l11ltvdfwi" path="res://assets/sprites/player/PlayerFront-1.png.png" id="8_ke2ow"]
+[ext_resource type="Texture2D" uid="uid://cod4kl2rwn8ls" path="res://assets/sprites/player/PlayerIdleRight-1.png.png" id="8_wqfne"]
+[ext_resource type="Shader" uid="uid://c0ekix5ewu7tx" path="res://shaders/outline.gdshader" id="9_hax0n"]
+[ext_resource type="Texture2D" uid="uid://yw8yynh4copb" path="res://assets/sprites/player/PlayerFront-2.png.png" id="9_ujl30"]
+[ext_resource type="Texture2D" uid="uid://e0fj8whs575w" path="res://assets/sprites/player/PlayerIdleRight-2.png.png" id="9_wnwbv"]
+[ext_resource type="Texture2D" uid="uid://dtn4a473ujjvk" path="res://assets/sprites/player/PlayerFront-3.png.png" id="10_31cv2"]
+[ext_resource type="Texture2D" uid="uid://nkugcant8vs1" path="res://assets/sprites/player/PlayerFront-4.png.png" id="11_pf23h"]
+[ext_resource type="Texture2D" uid="uid://b50nonorqbagl" path="res://assets/sprites/player/Sound-1.png.png" id="20_60mlk"]
+[ext_resource type="PackedScene" uid="uid://cjihcsy1vudva" path="res://scenes/conditionBar.tscn" id="32_gl8cc"]
+[ext_resource type="AudioStream" uid="uid://dm5lrr2i3lv24" path="res://assets/audio/PlayerWalk.wav" id="33_487ah"]
+[ext_resource type="AudioStream" uid="uid://c4hxcwbany4ig" path="res://assets/audio/Victory.wav" id="33_md1ol"]
+[ext_resource type="AudioStream" uid="uid://sdkrwimwh4ns" path="res://assets/audio/Failure.wav" id="34_jc3p3"]
+[ext_resource type="AudioStream" uid="uid://dx34rg4xam124" path="res://assets/sprites/player/Coin.wav" id="35_hax0n"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jc3p3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_wnwbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_gl8cc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_487ah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_md1ol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_bj30b")
+}],
+"loop": true,
+"name": &"click",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g2els"]
+radius = 40.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ur7pv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4r5pv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_60mlk")
+}],
+"loop": true,
+"name": &"player_idle",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_31cv2")
+}],
+"loop": true,
+"name": &"player_idle_back",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_pf23h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_dt7fs")
+}],
+"loop": true,
+"name": &"player_idle_left",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_wqfne")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_wnwbv")
+}],
+"loop": true,
+"name": &"player_idle_right",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_i4ail")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_a38lo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4ni07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_l71n6")
+}],
+"loop": true,
+"name": &"run_back",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_ke2ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ujl30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_31cv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_pf23h")
+}],
+"loop": true,
+"name": &"run_front",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ur7pv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_y4r1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_d2wvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3v2ag")
+}],
+"loop": true,
+"name": &"run_left",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qlg0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tuyoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_fjrip")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_smehm")
+}],
+"loop": true,
+"name": &"run_right",
+"speed": 4.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_t4otl"]
+shader = ExtResource("9_hax0n")
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4r5pv"]
+radius = 6.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dqkch"]
+radius = 12.041597
+
+[node name="player" type="CharacterBody2D" unique_id=1588008446 groups=["player"]]
+collision_layer = 3
+script = ExtResource("1_3vyb7")
+
+[node name="conditionBar" parent="." unique_id=1467388304 instance=ExtResource("32_gl8cc")]
+offset_left = -8.0
+offset_top = -18.0
+offset_right = 8.0
+offset_bottom = -2.0
+
+[node name="InteractionSprite" type="AnimatedSprite2D" parent="." unique_id=1607898495]
+z_index = 2
+texture_filter = 1
+position = Vector2(0, -18)
+sprite_frames = SubResource("SpriteFrames_jc3p3")
+animation = &"click"
+
+[node name="Sound" type="Area2D" parent="." unique_id=966026823]
+
+[node name="SoundShape2D" type="CollisionShape2D" parent="Sound" unique_id=310251185]
+shape = SubResource("CircleShape2D_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sound" unique_id=222306916]
+texture_filter = 1
+texture = ExtResource("20_60mlk")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1682724007]
+texture_filter = 1
+position = Vector2(-1.1368684e-13, 2.842171e-14)
+sprite_frames = SubResource("SpriteFrames_ur7pv")
+animation = &"run_back"
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="AnimatedSprite2D" unique_id=1066916577]
+z_index = 1
+texture_filter = 1
+material = SubResource("ShaderMaterial_t4otl")
+position = Vector2(-8.940697e-08, -5.364418e-07)
+scale = Vector2(1.0000001, 0.99999994)
+sprite_frames = SubResource("SpriteFrames_ur7pv")
+animation = &"run_back"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1311786376]
+position = Vector2(0, 2.3283064e-10)
+shape = SubResource("CircleShape2D_4r5pv")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=339983129]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=189656313]
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("CircleShape2D_dqkch")
+
+[node name="catchTimer" type="Timer" parent="." unique_id=1236962431]
+wait_time = 2.0
+
+[node name="stepTimer" type="Timer" parent="." unique_id=136945659]
+wait_time = 0.5
+
+[node name="tiredTimer" type="Timer" parent="." unique_id=123987272]
+wait_time = 2.0
+
+[node name="PauseMenuUI" type="CanvasLayer" parent="." unique_id=980666462]
+process_mode = 2
+visible = false
+
+[node name="Menu" type="ColorRect" parent="PauseMenuUI" unique_id=1971931800]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.2509804, 0.14509805, 0.13725491, 0.78431374)
+
+[node name="ResumeButton" type="Button" parent="PauseMenuUI/Menu" unique_id=1232382623]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 320.0
+offset_right = 832.0
+offset_bottom = 384.0
+mouse_behavior_recursive = 2
+theme_override_font_sizes/font_size = 40
+action_mode = 0
+text = "RESUME"
+
+[node name="MainMenuButton" type="Button" parent="PauseMenuUI/Menu" unique_id=270504562]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 448.0
+offset_right = 832.0
+offset_bottom = 512.0
+mouse_behavior_recursive = 2
+theme_override_font_sizes/font_size = 40
+action_mode = 0
+text = "MAIN MENU"
+
+[node name="Label" type="Label" parent="PauseMenuUI/Menu" unique_id=129158260]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 72.0
+offset_right = 788.0
+offset_bottom = 248.0
+theme_override_font_sizes/font_size = 60
+text = "PAUSE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WinPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1665388276]
+stream = ExtResource("33_md1ol")
+
+[node name="FailPlayer" type="AudioStreamPlayer2D" parent="." unique_id=1578161288]
+stream = ExtResource("34_jc3p3")
+
+[node name="CoinPlayer" type="AudioStreamPlayer2D" parent="." unique_id=708885796]
+stream = ExtResource("35_hax0n")
+volume_db = -10.0
+
+[node name="WalkPlayer" type="AudioStreamPlayer2D" parent="." unique_id=2039708511]
+stream = ExtResource("33_487ah")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="timeout" from="catchTimer" to="." method="_on_catch_timer_timeout"]
+[connection signal="timeout" from="stepTimer" to="." method="_on_step_timer_timeout"]
+[connection signal="timeout" from="tiredTimer" to="." method="_on_tired_timer_timeout"]
+[connection signal="pressed" from="PauseMenuUI/Menu/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="PauseMenuUI/Menu/MainMenuButton" to="." method="_on_main_menu_button_pressed"]

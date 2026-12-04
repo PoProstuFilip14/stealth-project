@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://f6et4wt8js3o"]
+
+[ext_resource type="Script" uid="uid://cjpta6yjliphy" path="res://scripts/victory_screen.gd" id="1_pfcnd"]
+[ext_resource type="Texture2D" uid="uid://r7l11ltvdfwi" path="res://assets/sprites/player/PlayerFront-1.png.png" id="2_rixwf"]
+[ext_resource type="Texture2D" uid="uid://jpsohtjjnbi1" path="res://assets/sprites/level_editor/Treasure.png" id="3_ll51u"]
+
+[node name="VictoryScreen" type="Node2D" unique_id=1381547853]
+script = ExtResource("1_pfcnd")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=898418424]
+
+[node name="victory_screen" type="ColorRect" parent="CanvasLayer" unique_id=130193332]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14117648, 0.29411766, 0.4, 1)
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/victory_screen" unique_id=1057167181]
+texture_filter = 1
+layout_mode = 0
+offset_left = 544.0
+offset_top = 104.0
+offset_right = 736.0
+offset_bottom = 296.0
+texture = ExtResource("2_rixwf")
+
+[node name="Label" type="Label" parent="CanvasLayer/victory_screen" unique_id=954653961]
+layout_mode = 0
+offset_left = -40.0
+offset_top = 280.0
+offset_right = 1320.0
+offset_bottom = 443.0
+theme_override_font_sizes/font_size = 70
+text = "ALL THE TREASURES
+ARE YOURS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/victory_screen" unique_id=252161890]
+texture_filter = 1
+layout_mode = 0
+offset_left = 256.0
+offset_top = 448.0
+offset_right = 384.0
+offset_bottom = 576.0
+texture = ExtResource("3_ll51u")
+
+[node name="TextureRect6" type="TextureRect" parent="CanvasLayer/victory_screen" unique_id=1928635706]
+texture_filter = 1
+layout_mode = 0
+offset_left = 960.0
+offset_top = 64.0
+offset_right = 1088.0
+offset_bottom = 192.0
+texture = ExtResource("3_ll51u")
+
+[node name="TextureRect5" type="TextureRect" parent="CanvasLayer/victory_screen" unique_id=1208927644]
+texture_filter = 1
+layout_mode = 0
+offset_left = 192.0
+offset_top = 64.0
+offset_right = 320.0
+offset_bottom = 192.0
+texture = ExtResource("3_ll51u")
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer/victory_screen" unique_id=1364453485]
+texture_filter = 1
+layout_mode = 0
+offset_left = 896.0
+offset_top = 448.0
+offset_right = 1024.0
+offset_bottom = 576.0
+texture = ExtResource("3_ll51u")
+
+[node name="QuitButton" type="Button" parent="CanvasLayer/victory_screen" unique_id=54533828]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 512.0
+offset_right = 832.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 40
+text = "MAIN MENU"
+
+[connection signal="pressed" from="CanvasLayer/victory_screen/QuitButton" to="." method="_on_quit_button_pressed"]

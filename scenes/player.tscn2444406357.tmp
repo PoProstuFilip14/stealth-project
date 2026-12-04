@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cwpi47lte5ie1"]
+
+[ext_resource type="Script" uid="uid://cbmaope8pmniu" path="res://scripts/player.gd" id="1_3vyb7"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_sh265"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sh265"]
+size = Vector2(1, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3vyb7"]
+size = Vector2(1.2, 1.2000003)
+
+[node name="player" type="CharacterBody2D" unique_id=1588008446 groups=["player"]]
+scale = Vector2(10, 10)
+script = ExtResource("1_3vyb7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=743678788]
+texture = SubResource("PlaceholderTexture2D_sh265")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1311786376]
+position = Vector2(0, 4.656613e-10)
+shape = SubResource("RectangleShape2D_sh265")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=339983129]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=189656313]
+position = Vector2(4.7683695e-08, -2.3841855e-08)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_3vyb7")
+
+[node name="catchTimer" type="Timer" parent="." unique_id=1236962431]
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="timeout" from="catchTimer" to="." method="_on_catch_timer_timeout"]

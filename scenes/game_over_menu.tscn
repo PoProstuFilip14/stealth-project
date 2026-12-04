@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://ddxgfhghara5r"]
+
+[ext_resource type="Script" uid="uid://k0oannylouyc" path="res://scripts/game_over_menu.gd" id="1_6ebp1"]
+
+[node name="GameOverMenu" type="Node2D" unique_id=1109093513]
+script = ExtResource("1_6ebp1")
+
+[node name="GameOverMenuUI" type="CanvasLayer" parent="." unique_id=1467936269]
+
+[node name="Menu" type="ColorRect" parent="GameOverMenuUI" unique_id=1912561077]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.54901963, 0.13725491, 0.13725491, 1)
+
+[node name="RestartButton" type="Button" parent="GameOverMenuUI/Menu" unique_id=1929253050]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 320.0
+offset_right = 832.0
+offset_bottom = 384.0
+theme_override_font_sizes/font_size = 40
+text = "RESTART"
+
+[node name="QuitButton" type="Button" parent="GameOverMenuUI/Menu" unique_id=971570597]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 448.0
+offset_right = 832.0
+offset_bottom = 512.0
+theme_override_font_sizes/font_size = 40
+text = "MAIN MENU"
+
+[node name="Label" type="Label" parent="GameOverMenuUI/Menu" unique_id=871750500]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 96.0
+offset_right = 960.0
+offset_bottom = 224.0
+theme_override_font_sizes/font_size = 60
+text = "YOU FAILED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="GameOverMenuUI/Menu/RestartButton" to="." method="_on_restart_button_pressed"]
+[connection signal="pressed" from="GameOverMenuUI/Menu/QuitButton" to="." method="_on_main_menu_button_pressed"]

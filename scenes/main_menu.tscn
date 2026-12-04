@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://cfdgn3p2nevv2"]
+
+[ext_resource type="Script" uid="uid://cijeprk05spe4" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="FontFile" uid="uid://7crjnuffiq0y" path="res://assets/fonts/PressStart2P-Regular.ttf" id="2_ekxnf"]
+
+[node name="MainMenu" type="Node2D" unique_id=1109093513]
+script = ExtResource("1_l6cm7")
+
+[node name="MainMenuUI" type="CanvasLayer" parent="." unique_id=1467936269]
+
+[node name="Menu" type="ColorRect" parent="MainMenuUI" unique_id=1912561077]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14117648, 0.29411766, 0.4, 1)
+
+[node name="ContinueButton" type="Button" parent="MainMenuUI/Menu" unique_id=1929253050]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 320.0
+offset_right = 832.0
+offset_bottom = 384.0
+theme_override_font_sizes/font_size = 40
+text = "CONTINUE"
+
+[node name="NewGameButton" type="Button" parent="MainMenuUI/Menu" unique_id=1452349939]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 416.0
+offset_right = 832.0
+offset_bottom = 480.0
+theme_override_font_sizes/font_size = 40
+text = "NEW GAME"
+
+[node name="QuitButton" type="Button" parent="MainMenuUI/Menu" unique_id=971570597]
+layout_mode = 0
+offset_left = 448.0
+offset_top = 512.0
+offset_right = 832.0
+offset_bottom = 576.0
+theme_override_font_sizes/font_size = 40
+text = "QUIT"
+
+[node name="Label" type="Label" parent="MainMenuUI/Menu" unique_id=871750500]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 104.0
+offset_right = 1156.0
+offset_bottom = 232.0
+theme_override_fonts/font = ExtResource("2_ekxnf")
+theme_override_font_sizes/font_size = 60
+text = "ALL THE TREASURES"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="MainMenuUI/Menu/ContinueButton" to="." method="_on_continue_button_pressed"]
+[connection signal="pressed" from="MainMenuUI/Menu/NewGameButton" to="." method="_on_new_game_button_pressed"]
+[connection signal="pressed" from="MainMenuUI/Menu/QuitButton" to="." method="_on_quit_button_pressed"]

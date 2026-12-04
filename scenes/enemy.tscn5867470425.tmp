@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cehkwr26bdqsy"]
+
+[ext_resource type="Script" uid="uid://dplcpvlyon22u" path="res://scripts/enemy.gd" id="1_7p1mj"]
+[ext_resource type="Script" uid="uid://ctuawov6sp5n7" path="res://scenes/vision.gd" id="2_md0e3"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_7xaro"]
+
+[node name="enemy" type="Node2D" unique_id=1006651097]
+scale = Vector2(10, 10)
+script = ExtResource("1_7p1mj")
+totalLoopTime = 20.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=42693367]
+texture = SubResource("PlaceholderTexture2D_7xaro")
+
+[node name="WaypointTimer" type="Timer" parent="." unique_id=724231451]
+one_shot = true
+
+[node name="Vision" type="Area2D" parent="." unique_id=108825186]
+script = ExtResource("2_md0e3")
+
+[node name="SpecialCollision" type="CollisionPolygon2D" parent="Vision" unique_id=229004578]
+polygon = PackedVector2Array(3.9999998, -3.9999998, 4.7999997, -3.1999998, 5.2, -2.3999999, 5.5999994, -0.79999995, 5.5999994, 0.79999995, 5.2, 2.3999999, 4.7999997, 3.1999998, 3.9999998, 3.9999998, 0, 0)
+
+[node name="RayCast2D" type="RayCast2D" parent="Vision" unique_id=342702960]
+target_position = Vector2(5.5999994, 0)
+
+[node name="RayCast2D2" type="RayCast2D" parent="Vision" unique_id=2087049009]
+scale = Vector2(0.99999994, 0.99999994)
+target_position = Vector2(5.6000004, 0)
+
+[node name="RayCast2D3" type="RayCast2D" parent="Vision" unique_id=881334974]
+target_position = Vector2(5.5999994, 0)
+
+[connection signal="timeout" from="WaypointTimer" to="." method="_on_waypoint_timer_timeout"]
+[connection signal="body_entered" from="Vision" to="Vision" method="_on_body_entered"]
+[connection signal="body_exited" from="Vision" to="Vision" method="_on_body_exited"]
+[connection signal="player_detected" from="Vision" to="." method="_on_vision_player_detected"]
