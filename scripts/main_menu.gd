@@ -9,7 +9,7 @@ func _ready() -> void:
 	print_orphan_nodes()
 	Game.load_game()
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-	if Game.current_level == "res://scenes/levels/level_1.tscn":
+	if Game.current_level == "res://scenes/levels/level_0.tscn":
 		continueButton.disabled = true
 
 
@@ -18,11 +18,11 @@ func _on_quit_button_pressed() -> void:
 
 
 func _on_new_game_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/levels/level_1.tscn")
+	get_tree().change_scene_to_file("res://scenes/levels/level_0.tscn")
 	queue_free()
 
 
 func _on_continue_button_pressed() -> void:
-	if Game.current_level != "res://scenes/levels/level_1.tscn":
+	if Game.current_level != "res://scenes/levels/level_0.tscn":
 		get_tree().change_scene_to_file(Game.current_level)
 		queue_free()

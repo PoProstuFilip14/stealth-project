@@ -3,7 +3,7 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	Game.current_level = "res://scenes/levels/level_1.tscn"
+	Game.current_level = "res://scenes/levels/level_0.tscn"
 	Game.save_game()
 
 

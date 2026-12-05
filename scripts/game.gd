@@ -2,7 +2,7 @@ extends Node
 
 
 const SAVE_PATH = "user://savegame.save"
-var current_level = "res://scenes/levels/level_1.tscn"
+var current_level = "res://scenes/levels/level_0.tscn"
 
 
 func save_game():
@@ -22,7 +22,7 @@ func load_game():
 	if err == OK:
 		print("Loading game.")
 		
-		var saved_level = save_file.get_value("level", "current_level", "res://scenes/levels/level_1.tscn")
+		var saved_level = save_file.get_value("level", "current_level", "res://scenes/levels/level_0.tscn")
 		current_level = saved_level
 	else:
 		print("An error occurred while loading the game")

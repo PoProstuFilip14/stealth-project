@@ -7,5 +7,5 @@ func _ready() -> void:
 	Game.save_game()
 
 func finish_level():
-	get_tree().change_scene_to_file("res://scenes/victory_screen.tscn")
+	get_tree().change_scene_to_file("res://scenes/levels/level_3.tscn")
 	queue_free()
